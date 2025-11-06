@@ -9,7 +9,7 @@ const AddExpense = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    await axios.post("http://127.0.0.1:5000/expense_bp/expenses", form);
+    await axios.post("https://expensestrackingprojectbackend.onrender.com/expense_bp/expenses", form);
     alert("Expense added successfully!");
     navigate("/expenses");
     setForm({ category: "", amount: "", note: "", date: "" });

@@ -10,7 +10,7 @@ const ExpenseList = () => {
         setLoading(true);
         setError(null);
         try {
-            const res = await axios.get("http://127.0.0.1:5000/expense_bp/expenses");
+            const res = await axios.get("https://expensestrackingprojectbackend.onrender.com/expense_bp/expenses");
             setExpenses(res.data || []);
         } catch (err) {
             console.error(err);
